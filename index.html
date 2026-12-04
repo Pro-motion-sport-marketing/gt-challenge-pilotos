@@ -1,7 +1,4 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gran Final · Indicaciones para pilotos · GT Challenge de las Américas</title>
-<meta name="description" content="Indicaciones definitivas de la reunión de pilotos · Final instructions from the drivers’ briefing">
-<link rel="icon" href="assets/marca-agua.png"><style>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gran Final · Indicaciones para pilotos · GT Challenge de las Américas</title><meta name="description" content="Indicaciones definitivas de la reunión de pilotos · Final instructions from the drivers’ briefing"><link rel="icon" href="assets/marca-agua.png"><style>
 @font-face{font-family:Clash;src:url(assets/ClashDisplay-Semibold.otf);font-weight:600}
 @font-face{font-family:Clash;src:url(assets/ClashDisplay-Medium.otf);font-weight:500}
 :root{--ink:#15151a;--mut:#5b5b66;--o1:#e8391e;--o2:#f7a400;--line:#ecdcc8}
@@ -24,22 +21,26 @@ table.q{width:100%;border-collapse:collapse;margin:4px 0 10px;font-size:14px}
 .agenda{font-weight:600;background:#fff4e2;border-left:4px solid var(--o2);padding:10px 14px;margin:6px 0 16px}
 .close{margin:0 0 10px}.sign{margin:0;font-size:14px}
 
-body{background:#f3f1ee}
+body{background:#f3f1ee;transition:background .25s}
 .paper{max-width:860px;margin:0 auto;background:#fff;position:relative;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.08)}
-.paper>img.hd,.paper>img.ft{display:block;width:100%}
+.paper>img.hd,.paper>img.ft{width:100%}
+.paper>img.hd.lt,.paper>img.ft.lt{display:block}
 .wm{position:absolute;left:12%;top:240px;width:76%;pointer-events:none}
 .content{position:relative;padding:4px 64px 10px}
-.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:8px;padding:10px;background:rgba(243,241,238,.92);backdrop-filter:blur(6px)}
-.bar button,.bar a{font:600 13px/1 Clash,sans-serif;letter-spacing:.06em;border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:10px 16px;border-radius:40px;cursor:pointer;text-decoration:none}
-.bar button.on{background:var(--ink);color:#fff}
-.bar a{border-color:var(--o1);color:var(--o1)}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:10px;background:rgba(243,241,238,.92);backdrop-filter:blur(6px)}
+.grp{display:flex;gap:4px;padding:3px;border-radius:40px;background:rgba(0,0,0,.06)}
+.bar button,.bar a{font:600 13px/1 Clash,sans-serif;letter-spacing:.06em;border:0;background:transparent;color:var(--ink);padding:10px 16px;border-radius:40px;cursor:pointer;text-decoration:none}
+.bar button.on{background:var(--ink);color:var(--paper,#fff)}
+.bar a{border:1.5px solid var(--o1);color:var(--o1)}
 [data-lang]{display:none}[data-lang].show{display:block}
-@media(max-width:640px){.content{padding:0 22px 6px}h1{font-size:26px}.meta{grid-template-columns:1fr 1fr}.wm{top:160px}}
-</style></head><body>
-<div class="bar"><button id="b-es" class="on" onclick="L('es')">Español</button><button id="b-en" onclick="L('en')">English</button>
-<a id="dl" href="GT-Challenge-Gran-Final-Indicaciones-pilotos-ES.pdf" download>PDF</a></div>
-<div class="paper"><img class="hd" src="assets/header.png" alt="GT Challenge de las Américas"><img class="wm" src="assets/marca-agua.png" alt="">
-<div class="content"><div data-lang="es" class="show"><p class="kicker">Reunión de pilotos · Documento oficial</p><h1>Indicaciones definitivas para la Gran Final</h1><p class="sub">6.ª y última fecha del campeonato · Autódromo Panamá</p>
+.dk{display:none!important}
+body.dark{--ink:#f1efe9;--mut:#a9a6b0;--line:#34313a;--paper:#111015;background:#050507}
+body.dark .paper{background:#111015;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+body.dark .agenda{background:#2a1f10}
+body.dark .bar{background:rgba(5,5,7,.9)}body.dark .grp{background:rgba(255,255,255,.08)}
+body.dark .lt{display:none!important}body.dark .dk{display:block!important}
+@media(max-width:640px){.content{padding:0 22px 6px}h1{font-size:26px}.meta{grid-template-columns:1fr 1fr}.wm{top:160px}.bar button,.bar a{padding:9px 12px}}
+</style></head><body><div class="bar"><div class="grp"><button id="b-es" class="on" onclick="L('es')">Español</button><button id="b-en" onclick="L('en')">English</button></div><div class="grp"><button id="t-claro" class="on" onclick="T('claro')" title="Blanco / White">☀︎</button><button id="t-oscuro" onclick="T('oscuro')" title="Negro / Black">☾</button></div><a id="dl" href="GT-Challenge-Gran-Final-Indicaciones-pilotos-ES.pdf" download>PDF ↓</a></div><div class="paper"><img class="hd lt" src="assets/header.png" alt="GT Challenge de las Américas"><img class="hd dk" src="assets/header_dark.png" alt="GT Challenge de las Américas"><img class="wm lt" src="assets/marca-agua.png" alt=""><img class="wm dk" src="assets/marca-agua_dark.png" alt=""><div class="content"><div data-lang="es" class="show"><p class="kicker">Reunión de pilotos · Documento oficial</p><h1>Indicaciones definitivas para la Gran Final</h1><p class="sub">6.ª y última fecha del campeonato · Autódromo Panamá</p>
 <dl class="meta"><div><dt>Fecha</dt><dd>Viernes 4 de diciembre de 2026</dd></div><div><dt>Carrera</dt><dd>Sábado 5 de diciembre de 2026</dd></div><div><dt>Para</dt><dd>Pilotos y equipos de las 5 categorías</dd></div><div><dt>Emite</dt><dd>Dirección de Carrera</dd></div></dl>
 <p class="intro">En la reunión de pilotos de hoy, Dirección de Carrera dio las indicaciones para la sexta y última fecha del GT Challenge de las Américas. Este documento las resume y tiene carácter oficial. Aplica a todas las categorías del GT Challenge de las Américas: <b>GTS, GTS Light, Turbo, GTS Junior y Super V8</b>. Léelo completo antes de salir a pista.</p>
 <section><h2><span>01</span>Inspección técnica y hojas de llantas</h2>
@@ -87,12 +88,12 @@ body{background:#f3f1ee}
 <ul><li>This is one of the widest tracks of the championship: <b>no contact between cars is allowed</b>.</li><li>The stewards have been informed and <b>will act on their own initiative</b>, without waiting for a protest. Do not risk a penalty.</li></ul></section>
 <section><h2><span>10</span>Blue flag and overtaking between classes</h2>
 <ul><li>There are many classes on track: respect the blue flag.</li><li><b>Drivers overtaking</b> must do so very carefully to avoid incidents.</li><li><b>Drivers being lapped</b> keep their line, pace and lane. The blue flag only warns that you are about to be overtaken; it does not require you to move. Change lanes only when you are completely sure.</li></ul></section>
-<p class="agenda">Today’s schedule: first practice at 12:45 p.m.</p><p class="close">Good luck to everyone in the Grand Final.</p><p class="sign"><b>Race Direction</b><br>GT Challenge de las Américas</p></div></div>
-<img class="ft" src="assets/footer.png" alt=""></div>
-<script>
-const P={es:"GT-Challenge-Gran-Final-Indicaciones-pilotos-ES.pdf",en:"GT-Challenge-Grand-Final-Drivers-briefing-EN.pdf"};
-function L(l){document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('show',e.dataset.lang===l));
-['es','en'].forEach(x=>document.getElementById('b-'+x).classList.toggle('on',x===l));
-document.getElementById('dl').href=P[l];document.documentElement.lang=l;history.replaceState(null,'','#'+l)}
-if(location.hash==='#en'||(!location.hash&&!(navigator.language||'es').startsWith('es')))L('en');
+<p class="agenda">Today’s schedule: first practice at 12:45 p.m.</p><p class="close">Good luck to everyone in the Grand Final.</p><p class="sign"><b>Race Direction</b><br>GT Challenge de las Américas</p></div></div><img class="ft lt" src="assets/footer.png" alt=""><img class="ft dk" src="assets/footer_dark.png" alt=""></div><script>const P={"es": {"claro": "GT-Challenge-Gran-Final-Indicaciones-pilotos-ES.pdf", "oscuro": "GT-Challenge-Gran-Final-Indicaciones-pilotos-ES-oscuro.pdf"}, "en": {"claro": "GT-Challenge-Grand-Final-Drivers-briefing-EN.pdf", "oscuro": "GT-Challenge-Grand-Final-Drivers-briefing-EN-dark.pdf"}};
+let S={l:'es',t:'claro'};
+function U(){document.getElementById('dl').href=P[S.l][S.t];history.replaceState(null,'','#'+S.l+(S.t==='oscuro'?'-dark':''))}
+function L(l){S.l=l;document.querySelectorAll('[data-lang]').forEach(e=>e.classList.toggle('show',e.dataset.lang===l));
+['es','en'].forEach(x=>document.getElementById('b-'+x).classList.toggle('on',x===l));document.documentElement.lang=l;U()}
+function T(t){S.t=t;document.body.classList.toggle('dark',t==='oscuro');['claro','oscuro'].forEach(x=>document.getElementById('t-'+x).classList.toggle('on',x===t));U()}
+const h=location.hash;if(h.includes('dark'))T('oscuro');
+if(h.startsWith('#en')||(!h&&!(navigator.language||'es').startsWith('es')))L('en');
 </script></body></html>
